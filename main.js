@@ -55,3 +55,21 @@ ampersand.addEventListener("click", goUp);
 function goUp(){
   ampersand.classList.toggle("up");
 }
+
+/**
+ * MARK: de development
+ */
+
+const developLink = document.querySelector("a[href='#development']");
+
+developLink.addEventListener("dblclick", shake);
+developLink.addEventListener('animationend', unshake);
+
+function shake(){
+  developLink.classList.add("shaking");
+}
+
+function unshake(){
+  developLink.classList.remove("shaking")
+}
+
