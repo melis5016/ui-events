@@ -73,3 +73,19 @@ function unshake(){
   developLink.classList.remove("shaking")
 }
 
+/**
+ * MARK: de sprint 5
+ */
+
+const sprint5Link = document.querySelector("a[href='#sprint-5'");
+
+sprint5Link.addEventListener("focusin", chameleonize);
+sprint5Link.addEventListener("focusout", deChameleonize);
+
+function chameleonize(){
+  sprint5Link.classList.add("colorChanging")
+}
+
+function deChameleonize(){
+  sprint5Link.classList.remove("colorChanging")
+}
