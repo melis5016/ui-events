@@ -89,3 +89,7 @@ function chameleonize(){
 function deChameleonize(){
   sprint5Link.classList.remove("colorChanging")
 }
+
+/**
+ * MARK: de fix
+ */
