@@ -27,7 +27,7 @@ designLink.addEventListener('animationend', jumpHandler)
 
 // Stap 1: querySelector
 // let scaleLink = document.querySelector...
-const scaleLink = document.querySelector('li:nth-of-type(1)');
+const scaleLink = document.querySelector('a[href="#frontend"]');
 
 // Stap 2: addEventListener
 // scaleLink.addEventListener...
@@ -39,3 +39,9 @@ scaleLink.addEventListener("click", scale)
 function scale(){
   scaleLink.classList.toggle("groot");
 }
+
+/**
+ * ding 3
+ */
+
+const ampersand = document.querySelector("li:nth-of-typeof(3)");

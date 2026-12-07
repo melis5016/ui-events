@@ -85,12 +85,15 @@ a[href="#design"] {
 
 /* Hieronder komen jouw animaties en stijlen */
 
-ul li:nth-of-type(1){
+
+
+ a[href="#frontend"]{
   
-  transition: .2s
+  transition: scale 600s;
 }
 
 .groot{
-  scale: 5;
+  scale: 50;
 }
+
 
