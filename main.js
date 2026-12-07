@@ -27,9 +27,15 @@ designLink.addEventListener('animationend', jumpHandler)
 
 // Stap 1: querySelector
 // let scaleLink = document.querySelector...
+const scaleLink = document.querySelector('li:nth-of-type(1)');
 
 // Stap 2: addEventListener
 // scaleLink.addEventListener...
+scaleLink.addEventListener("click", scale)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 // scaleLink.classList.toggle...
+
+function scale(){
+  scaleLink.classList.toggle("groot");
+}
