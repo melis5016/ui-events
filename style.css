@@ -89,12 +89,12 @@ a[href="#design"] {
 
  a[href="#frontend"]{
   
-  transition: scale 60s ease-in;
+  transition: scale 2s ease-in;
 }
 
 .groot{
-  scale: 50;
-  transition: scale .2s;
+  scale: 500;
+  /* transition: 2s; */
 }
 
 
