@@ -154,3 +154,18 @@ a[href='#sprint-5']{
 
 /* MARK: the the */
 
+@keyframes spinnie {
+  0%{
+    rotate: 0turn;
+  }
+  100%{
+    rotate: 1turn;
+  }
+}
+
+.spinnnnn{
+  animation-name: spinnie;
+  animation-duration: .0001s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}

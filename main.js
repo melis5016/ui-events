@@ -111,3 +111,16 @@ function fixTheFlow(){
 /**
  * MARK: the the
  */
+
+const the = document.querySelector("a[href='#the']");
+
+the.addEventListener("mouseover", stayStill);
+the.addEventListener("mouseout", goSpinny);
+
+function stayStill(){
+  the.classList.remove("spinnnnn");
+}
+
+function goSpinny(){
+  the.classList.add("spinnnnn");
+}
