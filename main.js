@@ -25,6 +25,10 @@ designLink.addEventListener('animationend', jumpHandler)
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 
+/**
+ * MARK: de frontend
+ */
+
 // Stap 1: querySelector
 // let scaleLink = document.querySelector...
 const scaleLink = document.querySelector('a[href="#frontend"]');
@@ -41,7 +45,7 @@ function scale(){
 }
 
 /**
- * ding 3
+ * MARK: de ampersand
  */
 
 const ampersand = document.querySelector("a[href='#and']");

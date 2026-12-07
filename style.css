@@ -85,7 +85,7 @@ a[href="#design"] {
 
 /* Hieronder komen jouw animaties en stijlen */
 
-
+/* MARK: de frontend */
 
  a[href="#frontend"]{
   
@@ -98,7 +98,7 @@ a[href="#design"] {
 }
 
 
-
+/* MARK: de ampersand */
 
 a[href="#and"]{
   transition: translate 1s;
