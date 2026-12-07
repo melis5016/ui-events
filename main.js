@@ -44,4 +44,10 @@ function scale(){
  * ding 3
  */
 
-const ampersand = document.querySelector("li:nth-of-typeof(3)");
+const ampersand = document.querySelector("a[href='#and']");
+
+ampersand.addEventListener("click", goUp);
+
+function goUp(){
+  ampersand.classList.toggle("up");
+}

@@ -98,3 +98,15 @@ a[href="#design"] {
 }
 
 
+
+
+a[href="#and"]{
+  transition: translate 1s;
+
+
+&.up{
+  translate: 0 -100vh;
+  transition: 20s;
+}
+
+}
