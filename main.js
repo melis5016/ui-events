@@ -93,3 +93,17 @@ function deChameleonize(){
 /**
  * MARK: de fix
  */
+
+const fixLink = document.querySelector("a[href='#fix']");
+
+fixLink.addEventListener("mouseover", ruinTheFlow)
+fixLink.addEventListener("click", fixTheFlow)
+         
+function ruinTheFlow(){
+  fixLink.textContent = "Ruin";
+}
+
+function fixTheFlow(){
+  fixLink.textContent = "Fix";
+
+}
