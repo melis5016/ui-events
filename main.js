@@ -124,3 +124,20 @@ function stayStill(){
 function goSpinny(){
   the.classList.add("spinnnnn");
 }
+
+/**
+ * MARK: the flow
+ */
+
+const flippyFlow = document.querySelector("a[href='#flow'");
+
+document.addEventListener("mousedown", flipTheFlow);
+document.addEventListener("mouseup", unflipTheFlow)
+
+function flipTheFlow(){
+  flippyFlow.classList.add("flipped")
+}
+
+function unflipTheFlow(){
+  flippyFlow.classList.remove("flipped");
+}

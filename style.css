@@ -134,10 +134,10 @@ a[href="#development"]{
 
 @keyframes chameleonizing {
   0%{
-    filter: brightness(3) hue-rotate(0turn);
+    filter: brightness(5) hue-rotate(0turn);
   }
   100%{
-    filter: brightness(3) hue-rotate(1turn);
+    filter: brightness(5) hue-rotate(1turn);
 
   }
 }
@@ -145,9 +145,9 @@ a[href="#development"]{
 a[href='#sprint-5']{
   &.colorChanging{
     animation-name: chameleonizing;
-    animation-duration: 1s;
-    animation-iteration-count: 20;
-    animation-direction: alternate;
+    animation-duration:2s;
+    animation-iteration-count: infinite;
+    /* animation-direction: alternate; */
     animation-timing-function: linear;
   }
 }
@@ -168,4 +168,20 @@ a[href='#sprint-5']{
   animation-duration: .0001s;
   animation-iteration-count: infinite;
   animation-timing-function: linear;
+}
+
+/* MARK: the flow */
+
+
+li:has(a[href='#flow']){
+  /* rotate: .9turn; */
+  perspective: 10em;
+    transform-style: preserve-3d;
+    a{
+      
+    transition: .2s
+    }
+  .flipped{
+    rotate: X 1.5turn;
+  }
 }
