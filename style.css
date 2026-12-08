@@ -189,5 +189,11 @@ li:has(a[href='#flow']){
 /* MARK: the user */
 
 a[href='#user']{
+  /* custom propertis die straks wordt aangepast via JavaScript */
+  --colour: #000; 
+  --bgColour: #fff;
+  color: var(--colour);
+  border-color: var(--colour);
+  background-color: var(--bgColour);
   
 }

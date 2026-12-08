@@ -150,7 +150,8 @@ function unflipTheFlow(){
 // userLink identificeren zodat de js weet welk element er straks verandert moet worden
 const userLink = document.querySelector("a[href='#user']");
 
-  const hexArray = ['0','0','0'];
+const hexArray = ['0','0','0'];
+const reverseHexArray = ['f', 'f', 'f'];
 
 // als er op een toets wordt gedrukt
 document.addEventListener("keydown", (event)=>{
@@ -174,24 +175,39 @@ document.addEventListener("keydown", (event)=>{
     hexNum = hexNum - 16;
   }
 
+  // maak een variabele aan voor het tegenovergestelde getal voorde tegengestelde kleur straks
+  reverseHexNum = 15-hexNum;
+
   console.log("hexNum: " + hexNum)
+  console.log("reverseHexNum: " + reverseHexNum)
 
   // verander het verminderde getal weer in een hexadecimaal getal
   const hexaDecimal = hexNum.toString(16);
+  const reverseHex = reverseHexNum.toString(16);
   
   console.log("hexaDecimal: " + hexaDecimal)
+  console.log("reverseHex: " + reverseHex)
 
   // voeg het nieuwe hexadecimale getal toe aan de voorkant van de array, schuif de rest op
   hexArray.splice(0,0,hexaDecimal);
+  reverseHexArray.splice(0,0,reverseHex);
 
   // en verwijder het laatste ding in de array
   hexArray.pop();
+  reverseHexArray.pop();
 
   console.log(hexArray);
+  console.log(reverseHexArray);
 
   // verander de array in een string die begint met een '#' (nu is het zeker weten een valide hexcode)
-  let colour = "#" + hexArray.join('');
+  const colour = "#" + hexArray.join('');
+  const reverseColour = "#" + reverseHexArray.join('');
 
   console.log(colour)
+
+  userLink.style.setProperty('--bgColour', colour);
+  userLink.style.setProperty('--colour', reverseColour);
+
+  userLink.textContent = colour;
 
 });
