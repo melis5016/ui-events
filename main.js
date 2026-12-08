@@ -141,3 +141,57 @@ function flipTheFlow(){
 function unflipTheFlow(){
   flippyFlow.classList.remove("flipped");
 }
+
+/**
+ *  MARK: the user
+ */
+
+
+// userLink identificeren zodat de js weet welk element er straks verandert moet worden
+const userLink = document.querySelector("a[href='#user']");
+
+  const hexArray = ['0','0','0'];
+
+// als er op een toets wordt gedrukt
+document.addEventListener("keydown", (event)=>{
+  // uitvogelen welke knop er is gedrukt
+  const keyName = event.key
+
+  // knopinvoer veranderen naar getal
+  const keyCode = keyName.toString( 32 ) // 32 is de max :( dus we kunnen geen w, x, y of z invoeren :(
+  console.log("keycode: " + keyCode)
+  
+
+  let hexNum = parseInt(keyCode, 32) // de ingevoerde letter veranderen naar een getal
+  console.log("hexNum: " + hexNum)
+
+
+  if(isNaN(hexNum)||hexNum > 31){ //als het getal ongeldig is (Nan, bij een w, x, y of z) of veel te hoog (als je bijvoorbeeld alt of ctrl intypt), geef 0 terug
+    hexNum = 0;
+  }
+  if(hexNum > 15){
+    console.log(`too high! ${hexNum} minus 16 equals:`)
+    hexNum = hexNum - 16;
+  }
+
+  console.log("hexNum: " + hexNum)
+
+  // verander het verminderde getal weer in een hexadecimaal getal
+  const hexaDecimal = hexNum.toString(16);
+  
+  console.log("hexaDecimal: " + hexaDecimal)
+
+  // voeg het nieuwe hexadecimale getal toe aan de voorkant van de array, schuif de rest op
+  hexArray.splice(0,0,hexaDecimal);
+
+  // en verwijder het laatste ding in de array
+  hexArray.pop();
+
+  console.log(hexArray);
+
+  // verander de array in een string die begint met een '#' (nu is het zeker weten een valide hexcode)
+  let colour = "#" + hexArray.join('');
+
+  console.log(colour)
+
+});
