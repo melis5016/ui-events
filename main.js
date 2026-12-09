@@ -150,24 +150,25 @@ function unflipTheFlow(){
 // userLink identificeren zodat de js weet welk element er straks verandert moet worden
 const userLink = document.querySelector("a[href='#user']");
 
+// de arrays aanmaken met de defaults
 const hexArray = ['0','0','0'];
 const reverseHexArray = ['f', 'f', 'f'];
 
-// als er op een toets wordt gedrukt
+// wacht tot er op een toets wordt gedrukt
 document.addEventListener("keydown", (event)=>{
-  // uitvogelen welke knop er is gedrukt
+
+  console.clear();
+
+  // uitvogelen op welke knop er is gedrukt
   const keyName = event.key
-
-  // knopinvoer veranderen naar getal
-  const keyCode = keyName.toString( 32 ) // 32 is de max :( dus we kunnen geen w, x, y of z invoeren :(
-  console.log("keycode: " + keyCode)
+  console.log("keyName: " + keyName)
   
-
-  let hexNum = parseInt(keyCode, 32) // de ingevoerde letter veranderen naar een getal
+  // de ingevoerde letter veranderen naar een getal
+  let hexNum = parseInt(keyName, 32) 
   console.log("hexNum: " + hexNum)
 
-
-  if(isNaN(hexNum)||hexNum > 31){ //als het getal ongeldig is (Nan, bij een w, x, y of z) of veel te hoog (als je bijvoorbeeld alt of ctrl intypt), geef 0 terug
+  //als het getal ongeldig is (Nan, bij een w, x, y of z) of veel te hoog (als je bijvoorbeeld alt of ctrl intypt), geef 0 terug
+  if(isNaN(hexNum)||hexNum > 31){ 
     hexNum = 0;
   }
   if(hexNum > 15){
